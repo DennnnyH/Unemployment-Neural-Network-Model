@@ -17,7 +17,7 @@ import yfinance as yf
 from dotenv import load_dotenv
 from fredapi import Fred
 
-START = "1970-01-01"
+START = "1967-01-01"
 LAGS = (1, 2, 3, 4)
 OUT = Path("data/quarterly_features.csv")
 
